@@ -1,0 +1,11 @@
+# Template de configuración Hermes - Secrets omitted
+# Copiar a ~/.hermes/.env y completar con tus API keys
+
+## OpenRouter
+OPENROUTER_API_KEY=tu_openrouter_api_key_aqui
+
+## Honcho
+HONCHO_API_KEY=tu_honcho_api_key_aqui
+
+## GitHub (ya configurado con gh cli)
+# No necesita variable - usa gh auth directamente
